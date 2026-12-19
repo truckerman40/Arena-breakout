@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Arena Strike Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud">
+  <div class="brand">ARENA STRIKE <span>ONLINE</span></div>
+  <div class="stats"><span>HEALTH <b id="health">100</b></span><span>PLAYERS <b id="count">1</b></span><span>KILLS <b id="kills">0</b></span></div>
+</div>
+<div id="game"></div>
+<div id="crosshair">+</div>
+<div id="lobby" class="panel">
+  <h1>ARENA STRIKE</h1><p>Online multiplayer arena shooter</p>
+  <input id="name" maxlength="16" placeholder="Your player name" value="Player">
+  <button id="join">JOIN ARENA</button>
+  <small>WASD move · Mouse aim · Click shoot · Esc unlock mouse</small>
+</div>
+<div id="notice"></div>
+<div id="leaderboard" class="panel"><b>LEADERBOARD</b><ol id="scores"></ol></div>
+<div id="mobile">
+  <button data-key="w">▲</button><div><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div>
+  <button id="mobileFire">FIRE</button>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script type="module" src="game.js"></script>
+</body>
+</html>
